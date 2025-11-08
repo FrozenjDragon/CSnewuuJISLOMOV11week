@@ -1,0 +1,477 @@
+// // // // #include <iostream>
+// // // // using namespace std;
+// // // //
+// // // // int main() {
+// // // //     int n, m;
+// // // //     cout << "Enter the number of rows and columns of matrix: ";
+// // // //     cin >> n >> m;
+// // // //     int matrix[100][100];
+// // // //     cout << "Enter the elements of the matrix:" << endl;
+// // // //     for (int i = 0; i < n; i++) {
+// // // //         for (int j = 0; j < m; j++) {
+// // // //             cin >> matrix[i][j];
+// // // //         }
+// // // //     }
+// // // //
+// // // //     cout << "Matrix elements are:" << endl;
+// // // //     for (int i = 0; i < n; i++) {
+// // // //         for (int j = 0; j < m; j++) {
+// // // //             cout << matrix[i][j] << " ";
+// // // //         }
+// // // //         cout << endl;
+// // // //     }
+// // // //
+// // // //     return 0;
+// // // // }
+// // //
+// // // // #include <iostream>
+// // // // using namespace std;
+// // // //
+// // // // int main() {
+// // // //     int n, m;
+// // // //     cout << "Enter the number of rows and columns of matrix: ";
+// // // //     cin >> n >> m;
+// // // //     int matrix[100][100];
+// // // //     cout << "Enter the elements of the matrix:" << endl;
+// // // //     for (int i = 0; i < n; i++) {
+// // // //         for (int j = 0; j < m; j++) {
+// // // //             cin >> matrix[i][j];
+// // // //         }
+// // // //     }
+// // // //
+// // // //     cout << "Matrix elements are:" << endl;
+// // // //     for (int i = 0; i < n; i++) {
+// // // //         for (int j = 0; j < m; j++) {
+// // // //             cout << matrix[i][j] << " ";
+// // // //         }
+// // // //         cout << endl;
+// // // //     }
+// // // //     int sum = 0;
+// // // //     for (int i = 0; i < n; i++) {
+// // // //         for (int j = 0; j < m; j++) {
+// // // //             sum += matrix[i][j];
+// // // //         }
+// // // //     }
+// // // // cout <<"sum is: " << sum << endl;
+// // // //     return 0;
+// // // // }
+// // // #include <iostream>
+// // // using namespace std;
+// // //
+// // // int main() {
+// // //     int n, m;
+// // //     cout << "Enter the number of rows and columns of matrix: ";
+// // //     cin >> n >> m;
+// // //     int matrix[100][100];
+// // //     cout << "Enter the elements of the matrix:" << endl;
+// // //     for (int i = 0; i < n; i++) {
+// // //         for (int j = 0; j < m; j++) {
+// // //             cin >> matrix[i][j];
+// // //         }
+// // //     }
+// // //
+// // //     cout << "Matrix elements are:" << endl;
+// // //     for (int i = 0; i < n; i++) {
+// // //         for (int j = 0; j < m; j++) {
+// // //             cout << matrix[i][j] << " ";
+// // //         }
+// // //         cout << endl;
+// // //     }
+// // //
+// // //     for (int i = 0; i < n; i++) {
+// // //         int Max = matrix[i][0];
+// // //         for (int j = 1; j < m; j++) {
+// // //             if (matrix[i][j] > Max) {
+// // //                 Max = matrix[i][j];
+// // //             }
+// // //         }
+// // //         cout << "Maximum in row " << i + 1 << " is: " << Max << endl;
+// // //     }
+// // //
+// // //     return 0;
+// // //
+// // #include <iostream>
+// // #include <vector>
+// //
+// // using namespace std;
+// // int main() {
+// //     vector<int> numbers;
+// //     numbers.push_back(10);
+// //     numbers.push_back(20);
+// //     numbers.push_back(30);
+// //     cout << "Vectors elements"<< endl;
+// //     for (int x : numbers) {
+// //         cout << x <<" ";
+// //         cout<<"\nSize "<<numbers.size()<<endl;
+// //         cout<<"Capacity "<<numbers.capacity()<<endl;
+// //         numbers.pop_back();
+// //         cout<<"After pop_back "<<numbers.size()<<endl;
+// //     }
+// //
+// //
+// //
+// //
+//
+// // #include <iostream>
+// // #include <vector>
+// // using namespace std;
+// //
+// // int main() {
+// //     int n;
+// //     cin >> n;
+// //
+// //     vector<int> v(n);
+// //
+// //
+// //     for (int i = 0; i < n; i++) {
+// //         cin >> v[i];
+// //     }
+// //
+// //     int sum = 0;
+// //     for (int i = 0; i < v.size(); i++) {
+// //         cout << v[i];
+// //         if (i + 1 < v.size()) {
+// //             cout << " ";
+// //         }
+// //         sum += v[i];
+// //     }
+// //
+// //     cout << endl << "Sum = " << sum << endl;
+// //     return 0;
+// // }
+// // P6
+// // #include <iostream>
+// // #include <vector>
+// // using namespace std;
+// //
+// // int main() {
+// //     int n;
+// //     cout << "Enter size of square matrix: ";
+// //     cin >> n;
+// //     vector<vector<int>> a(n, vector<int>(n));
+// //     cout << "Enter elements:\n";
+// //     for (int i = 0; i < n; i++)
+// //         for (int j = 0; j < n; j++)
+// //             cin >> a[i][j];
+// //
+// //     int sum = 0;
+// //     for (int i = 0; i < n; i++) sum += a[i][i];
+// //     cout << "Sum of main diagonal = " << sum << endl;
+// //     return 0;
+// // }
+// // P 7
+// // #include <iostream>
+// // #include <vector>
+// // using namespace std;
+// // int main() {
+// //     int n, m;
+// //     cout << "Enter rows and columns: ";
+// //     cin >> n >> m;
+// //     vector<vector<int>> a(n, vector<int>(m));
+// //     cout << "Enter elements:\n";
+// //     for (int i = 0; i < n; i++)
+// //         for (int j = 0; j < m; j++)
+// //             cin >> a[i][j];
+// //     vector<vector<int>> t(m, vector<int>(n));
+// //     for (int i = 0; i < n; i++)
+// //         for (int j = 0; j < m; j++)
+// //             t[j][i] = a[i][j];
+// //     cout << "Transpose:\n";
+// //     for (auto &row : t) {
+// //         for (int x : row) cout << x << " ";
+// //         cout << "\n";
+// //     }
+// //     return 0;
+// // }
+// // P8
+// // #include <iostream>
+// // #include <vector>
+// // using namespace std;
+// // int main() {
+// //     int n, m;
+// //     cout << "Enter rows and columns: ";
+// //     cin >> n >> m;
+// //     vector<vector<int>> A(n, vector<int>(m)), B(n, vector<int>(m));
+// //     cout << "Enter first matrix:\n";
+// //     for (int i = 0; i < n; i++)
+// //         for (int j = 0; j < m; j++)
+// //             cin >> A[i][j];
+// //     cout << "Enter second matrix:\n";
+// //     for (int i = 0; i < n; i++)
+// //         for (int j = 0; j < m; j++)
+// //             cin >> B[i][j];
+// //
+// //     cout << "Sum matrix:\n";
+// //     for (int i = 0; i < n; i++) {
+// //         for (int j = 0; j < m; j++)
+// //             cout << A[i][j] + B[i][j] << " ";
+// //         cout << "\n";
+// //     }
+// //     return 0;
+// // }
+//
+// //P 9
+// // #include <iostream>
+// // #include <vector>
+// // using namespace std;
+// //
+// // int main() {
+// //     int p, q, r;
+// //     cout << "Enter sizes p q r (A is p×q, B is q×r): ";
+// //     cin >> p >> q >> r;
+// //     vector<vector<int>> A(p, vector<int>(q)), B(q, vector<int>(r));
+// //     cout << "Enter A:\n";
+// //     for (int i = 0; i < p; i++)
+// //         for (int j = 0; j < q; j++)
+// //             cin >> A[i][j];
+// //     cout << "Enter B:\n";
+// //     for (int i = 0; i < q; i++)
+// //         for (int j = 0; j < r; j++)
+// //             cin >> B[i][j];
+// //
+// //     vector<vector<int>> C(p, vector<int>(r, 0));
+// //     for (int i = 0; i < p; i++)
+// //         for (int k = 0; k < q; k++)
+// //             for (int j = 0; j < r; j++)
+// //                 C[i][j] += A[i][k] * B[k][j];
+// //
+// //     cout << "Product:\n";
+// //     for (auto &row : C) {
+// //         for (int x : row) cout << x << " ";
+// //         cout << "\n";
+// //     }
+// //     return 0;
+// // }
+//
+// //P 10
+// // #include <iostream>
+// // #include <vector>
+// // #include <algorithm>
+// // using namespace std;
+// //
+// // int main() {
+// //     int n;
+// //     cout << "Enter size of square matrix: ";
+// //     cin >> n;
+// //     vector<vector<int>> a(n, vector<int>(n));
+// //     for (int i = 0; i < n; i++)
+// //         for (int j = 0; j < n; j++)
+// //             cin >> a[i][j];
+// //
+// //     // transpose
+// //     for (int i = 0; i < n; i++)
+// //         for (int j = i + 1; j < n; j++)
+// //             swap(a[i][j], a[j][i]);
+// //     // reverse rows
+// //     for (auto &row : a)
+// //         reverse(row.begin(), row.end());
+// //
+// //     cout << "Rotated 90 degrees clockwise:\n";
+// //     for (auto &row : a) {
+// //         for (int x : row) cout << x << " ";
+// //         cout << "\n";
+// //     }
+// //     return 0;
+// // }
+//
+// // p 11
+// // #include <iostream>
+// // #include <vector>
+// // using namespace std;
+// //
+// // int main() {
+// //     int n, m;
+// //     cin >> n >> m;
+// //     vector<vector<int>> a(n, vector<int>(m));
+// //     for (int i = 0; i < n; i++)
+// //         for (int j = 0; j < m; j++)
+// //             cin >> a[i][j];
+// //
+// //     cout << "Column sums:\n";
+// //     for (int j = 0; j < m; j++) {
+// //         int s = 0;
+// //         for (int i = 0; i < n; i++) s += a[i][j];
+// //         cout << s << " ";
+// //     }
+// //     cout << "\n";
+// //     return 0;
+// // }
+// // p 12
+// #include <iostream>
+// #include <vector>
+// #include <algorithm>
+// using namespace std;
+// int main() {
+//     int n;
+//     cin >> n;
+//     vector<int> v(n);
+//     for (int i = 0; i < n; i++) cin >> v[i];
+//     reverse(v.begin(), v.end());
+//     for (int x : v) cout << x << " ";
+//     cout << "\n";
+//     return 0;
+// }
+// //P 13
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+//
+// int main() {
+//     int n;
+//     cin >> n;
+//     vector<int> v(n);
+//     for (int i = 0; i < n; i++) cin >> v[i];
+//     int x, k;
+//     cout << "Enter value and index: ";
+//     cin >> x >> k;
+//     if (k < 0) k = 0;
+//     if (k > (int)v.size()) k = v.size();
+//     v.insert(v.begin() + k, x);
+//     for (int a : v) cout << a << " ";
+//     cout << "\n";
+//     return 0;
+// }
+// // p 14
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+//
+// int main() {
+//     int n;
+//     cin >> n;
+//     vector<int> v(n);
+//     for (int i = 0; i < n; i++) cin >> v[i];
+//     int x;
+//     cin >> x;
+//     vector<int> res;
+//     for (int a : v) if (a != x) res.push_back(a);
+//     for (int a : res) cout << a << " ";
+//     cout << "\n";
+//     return 0;
+// }
+//
+// //P 15
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+//
+// int main() {
+//     int n;
+//     cin >> n;
+//     vector<int> v(n);
+//     for (int i = 0; i < n; i++) cin >> v[i];
+//     if (v.empty()) return 0;
+//     vector<int> res;
+//     res.push_back(v[0]);
+//     for (int i = 1; i < n; i++)
+//         if (v[i] != v[i - 1]) res.push_back(v[i]);
+//     for (int a : res) cout << a << " ";
+//     cout << "\n";
+//     return 0;
+// }
+//
+// //P 16
+// #include <iostream>
+// #include <vector>
+// #include <algorithm>
+// using namespace std;
+//
+// int main() {
+//     int n;
+//     cin >> n;
+//     vector<int> v(n);
+//     for (int i = 0; i < n; i++) cin >> v[i];
+//     sort(v.begin(), v.end());
+//     for (int a : v) cout << a << " ";
+//     cout << "\n";
+//     return 0;
+// }
+//
+// //P17
+// #include <iostream>
+// #include <vector>
+// #include <climits>
+// using namespace std;
+//
+// int main() {
+//     int n;
+//     cin >> n;
+//     vector<int> v(n);
+//     for (int i = 0; i < n; i++) cin >> v[i];
+//
+//     int mx = INT_MIN, second = INT_MIN;
+//     for (int x : v) {
+//         if (x > mx) { second = mx; mx = x; }
+//         else if (x > second && x < mx) second = x;
+//     }
+//     if (second == INT_MIN) cout << mx;
+//     else cout << second;
+//     cout << "\n";
+//     return 0;
+// }
+//
+// //P 18
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+//
+// int main() {
+//     int n;
+//     cout << "Enter size: ";
+//     cin >> n;
+//     vector<int> v(n);
+//     cout << "Enter elements:\n";
+//     for (int i = 0; i < n; i++) cin >> v[i];
+//     int x;
+//     cout << "Enter element to count: ";
+//     cin >> x;
+//
+//     int count = 0;
+//     for (int a : v)
+//         if (a == x) count++;
+//
+//     cout << "Element " << x << " appears " << count << " times.\n";
+//     return 0;
+// }
+//
+// //P19
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+//
+// int main() {
+//     vector<int> numbers;
+//     cout << "Adding elements: 10, 20, 30\n";
+//     numbers.push_back(10);
+//     numbers.push_back(20);
+//     numbers.push_back(30);
+//
+//     cout << "Vector elements: ";
+//     for (int x : numbers) cout << x << " ";
+//     cout << "\nSize: " << numbers.size();
+//     cout << "\nCapacity: " << numbers.capacity();
+//
+//     numbers.pop_back();
+//     cout << "\nAfter pop_back, size = " << numbers.size() << endl;
+//     return 0;
+// }
+//
+// // P 20
+// #include <iostream>
+// #include <vector>
+// using namespace std;
+//
+// int main() {
+//     int n;
+//     cout << "Enter size: ";
+//     cin >> n;
+//     vector<int> v(n);
+//     cout << "Enter elements:\n";
+//     for (int i = 0; i < n; i++) cin >> v[i];
+//
+//     cout << "Vector in reverse order:\n";
+//     for (int i = n - 1; i >= 0; i--)
+//         cout << v[i] << " ";
+//     cout << endl;
+//     return 0;
+// }
